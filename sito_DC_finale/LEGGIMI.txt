@@ -1,0 +1,22 @@
+SITO D&C TECHNICAL PARTNER - VERSIONE FINALE
+
+COSA C'E' DENTRO
+  index.html                  la pagina
+  video/film1_*.mp4           spazio -> villa (3 versioni)
+  video/film2_*.mp4           villa -> locale tecnico (3 versioni)
+       *_2560 : 2560x1440, 48 fps, per schermi grandi o retina
+       *_1920 : 1920x1080, 48 fps, ogni fotogramma indipendente: per la maggior parte dei computer (Full HD)
+       *_1280 : 1280x720, 24 fps, per telefoni, schermi piccoli o risparmio dati
+  img/villa_world_4k.jpg      la villa ferma, 4K (su cui si disegna la linea dell'energia)
+
+La pagina sceglie da sola la versione giusta in base allo schermo: servono tutti e sei i video.
+
+COME APRIRLO SUL COMPUTER
+  1. Estrai tutta la cartella dallo zip (non aprire index.html da dentro lo zip).
+  2. Apri index.html con Chrome, collegato a internet
+     (le librerie dello scroll fluido, GSAP e Lenis, si caricano dalla rete).
+  3. Tieni sempre index.html, la cartella "video" e la cartella "img" nello stesso posto.
+
+COME METTERLO ONLINE
+  Carica tutta la cartella sul vostro hosting mantenendo la stessa struttura.
+  Peso scaricato da un visitatore: circa 50 MB su un computer Full HD, circa 70 MB su schermi grandi, circa 16 MB su telefono.
